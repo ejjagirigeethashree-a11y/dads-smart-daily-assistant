@@ -1,0 +1,116 @@
+body {
+font-family: Arial, sans-serif;
+background: #f4f7fc;
+margin: 0;
+padding: 20px;
+}
+
+.container {
+max-width: 900px;
+margin: auto;
+}
+
+header {
+background: #4a90e2;
+color: white;
+text-align: center;
+padding: 20px;
+border-radius: 12px;
+}
+
+section {
+background: white;
+margin-top: 20px;
+padding: 20px;
+border-radius: 12px;
+box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.task-input {
+display: flex;
+gap: 10px;
+}
+
+input {
+flex: 1;
+padding: 10px;
+border: 1px solid #ccc;
+border-radius: 6px;
+}
+
+button {
+background: #4a90e2;
+color: white;
+border: none;
+padding: 10px 15px;
+border-radius: 6px;
+cursor: pointer;
+}
+
+button:hover {
+background: #357abd;
+}
+
+li {
+margin: 10px 0;
+list-style: none;
+padding: 10px;
+background: #f0f0f0;
+border-radius: 6px;
+}
+
+.delete-btn {
+background: red;
+margin-left: 10px;
+}
+
+.delete-btn:hover {
+background: darkred;
+}
+
+#taskCount {
+color: #4a90e2;
+font-weight: bold;
+}
+
+#dateTime {
+margin: 10px 0;
+font-weight: bold;
+}
+
+footer {
+margin-top: 20px;
+text-align: center;
+padding: 20px;
+background: #4a90e2;
+color: white;
+border-radius: 12px;
+}
+
+footer p {
+margin: 5px;
+}
+
+.dark {
+background: #1e1e1e;
+color: white;
+}
+
+.dark section {
+background: #333;
+color: white;
+}
+
+.dark input {
+background: #444;
+color: white;
+border: 1px solid #666;
+}
+
+.dark li {
+background: #555;
+}
+
+.dark footer {
+background: #222;
+}

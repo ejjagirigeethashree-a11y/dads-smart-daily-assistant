@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dad's Smart Daily Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>❤️ Dad's Smart Daily Assistant</h1>
+        <p>Helping Dad Stay Organized Every Day</p>
+
+        <h3 id="dateTime"></h3>
+
+        <button onclick="toggleDarkMode()">🌙 Dark Mode</button>
+    </header>
+
+    <section>
+        <h2>A Message for Dad</h2>
+        <p>
+            Dad, thank you for everything you do for our family.
+            This assistant helps manage tasks, reminders, medicines and daily planning.
+        </p>
+    </section>
+
+    <section>
+        <h2>Today's Tasks</h2>
+
+        <div class="task-input">
+            <input type="text" id="taskInput" placeholder="Enter a task">
+            <button onclick="addTask()">Add Task</button>
+        </div>
+
+        <h3 id="taskCount">Tasks Remaining: 0</h3>
+
+        <ul id="taskList"></ul>
+    </section>
+
+    <section>
+        <h2>Payment Reminders</h2>
+
+        <div class="task-input">
+            <input type="text" id="paymentInput" placeholder="Enter payment reminder">
+            <button onclick="addPayment()">Add Reminder</button>
+        </div>
+
+        <ul id="paymentList"></ul>
+    </section>
+    <section>
+    <h2>❤️ Health Tracker</h2>
+
+    <div class="task-input">
+        <input type="number" id="waterInput" placeholder="Glasses of water">
+        <button onclick="saveHealth()">Save</button>
+    </div>
+
+    <h3 id="healthStatus">Water Intake Today: 0 Glasses</h3>
+</section>
+
+   
+
+    <section>
+    <h2>📞 Emergency Contacts</h2>
+
+    <ul>
+        <li>Daughter: 6309034538</li>
+        <li>Doctor: 9876543211</li>
+        <li>Ambulance: 108</li>
+    </ul>
+
+    <button onclick="callHelp()">🚨 SOS Emergency</button>
+</section> 
+<section>
+    <h2>🌤 Weather</h2>
+
+    <h3 id="weatherInfo">
+        Hyderabad: 32°C, Sunny
+    </h3>
+</section>
+
+    <section>
+        <h2>🤖 Smart Assistant</h2>
+
+        <p id="assistantMessage">
+            Welcome Dad! Complete your important tasks first today.
+        </p>
+
+        <button onclick="showTip()">Get Smart Tip</button>
+    </section>
+
+    <footer>
+        <p>Dad's Smart Daily Assistant © 2026</p>
+        <p>Developed by  E Geethashree</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+```
